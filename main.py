@@ -6,7 +6,9 @@ quarter point on Dec 9, with sellers still in control below the channel
 top. The call fails if ETH closes above $1,467.20 — the exact Dec 8
 daily high on Binance, so a close above it genuinely proves the call
 wrong. It is written exactly as-is, no trailing newline, so the bytes
-are identical on every run.
+are identical on every run. The invalidation price is written with its
+thousands separator and decimal point intact, so the file holds exactly
+the number the call is judged against.
 
 The script is deliberately boring: it checks the line against the
 competition's gate (1 to 240 characters, one or two sentences, not
